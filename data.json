@@ -1,0 +1,392 @@
+[
+  {
+    "nome": "Gigantes de Aço",
+    "descricao": "É um filme indo-norte-americano de ficção científica e drama de ação, estrelado por Hugh Jackman e dirigido por Shawn Levy. É baseado no conto Steel de Richard Matheson, publicado em 1956 e adaptado para um episódio de Twilight Zone em 1963.O filme foi lançado em 7 de outubro de 2011.",
+    "ano": 2011,
+    "link": "https://www.imdb.com/pt/title/tt0433035/?ref_=nv_sr_srsg_7_tt_8_nm_0_in_0_q_gigantes",
+    "tags": [
+      "Ficção Científica",
+      "Ação",
+      "Drama"  
+    ]
+  },
+  {
+    "nome": "Homem de Ferro",
+    "descricao": "Iron Man estreou em Sydney em 14 de abril de 2008, e foi lançado nos Estados Unidos em 2 de maio de 2008. O filme foi um sucesso comercial e de crítica, arrecadando mais de 585 milhões de dólares e recebendo aclamação da crítica. O desempenho de Downey como Tony Stark foi particularmente elogiado.",
+    "ano": 2008,
+    "link": "https://www.imdb.com/pt/title/tt0371746/?ref_=fn_t_1",
+    "tags": [
+      "Super-herói",
+      "Ação",
+      "Épico" 
+    ]
+  },
+  {
+    "nome": "Interstelar",
+    "descricao": "Uma equipe de exploradores viaja através de um buraco de minhoca no espaço, na tentativa de garantir a sobrevivência da humanidade.",
+    "ano": 2014,
+    "link": "https://www.imdb.com/pt/title/tt0816692/?ref_=nv_sr_srsg_0_tt_7_nm_1_in_0_q_inter",
+    "tags": [
+        "Ficção Científica",
+        "Drama",
+        "Nolan"
+    ]
+  },
+  {
+    "nome": "Clube da Luta",
+    "descricao": "É um filme americano dirigido por David Fincher, e é baseado no romance homônimo de Chuck Palahniuk. O longa é estrelado por Brad Pitt, Edward Norton e Helena Bonham Carter. A trama acompanha o protagonista anônimo (Norton), que, insatisfeito com sua vida, forma um clube da luta com o vendedor de sabonetes Tyler Durden (Pitt) e se envolve com a enigmática Marla Singer (Carter).",
+    "ano": 1999,
+    "link": "https://www.imdb.com/pt/title/tt0137523/?ref_=nv_sr_srsg_3_tt_8_nm_0_in_0_q_clube%2520d",
+    "tags": [
+      "Drama",
+      "Clássico",
+      "Faroeste"
+    ]
+  },
+  {
+    "nome": "Django Livre",
+    "descricao": "Django Unchained recebeu críticas muito positivas e foi indicado para cinco prêmios no Oscar 2013, incluindo melhor filme. Christoph Waltz recebeu vários prêmios por sua atuação e ganhou o Globo de Ouro, o BAFTA e seu segundo Oscar de melhor ator coadjuvante. Seu primeiro Oscar foi para outro filme de Tarantino de 2009, Inglourious Basterds — poucos atores ganharam mais de uma vez nesta categoria. O filme arrecadou mais de 425 milhões de dólares nos cinemas em todo o mundo, tornando-o filme de maior bilheteria de Tarantino até hoje.",
+    "ano": 2012,
+    "link": "https://www.imdb.com/pt/title/tt1853728/?ref_=nv_sr_srsg_0_tt_6_nm_2_in_0_q_djang",
+    "tags": [
+      "Influente",
+      "Ação",
+      "Épico",
+      "Blockbuster",
+      "Drama"
+    ]
+  },
+  {
+    "nome": "The Batman",
+    "descricao": "é um filme de super-herói estadunidense, baseado no personagem Batman da editora DC Comics, um reboot da franquia Batman produzido pela 6th & Idaho e Dylan Clark Productions, e dirigido por Matt Reeves, roteirista junto com Peter Craig. É estrelado por Robert Pattinson como Bruce Wayne / Batman, ao lado de Zoë Kravitz, Paul Dano, e Colin Farrell. Que segue a história de Batman em seu segundo ano de luta contra o crime em busca de vingança, quando descobre a corrupção em Gotham City enquanto persegue o Charada/Enigma (Dano), um assassino em série que tem como alvo a elite de Gotham.",
+    "ano": 2022,
+    "link": "https://www.imdb.com/pt/title/tt1877830/?ref_=nv_sr_srsg_0_tt_8_nm_0_in_0_q_the%2520bat",
+    "tags": [
+      "Super-herói",
+      "Ação",
+      "Épico",
+      "Blockbuster",
+      "Terror"
+    ]
+  },
+  {
+    "nome": "Homem Aranha: Através do Aranhaverso",
+    "descricao": "É um filme de animação norte-americano de super-herói lançado em 2023 e estrelado pelo personagem Miles Morales / Homem-Aranha da Marvel Comics. O filme foi produzido pela Columbia Pictures e Sony Pictures Animation em associação com a Marvel Entertainment e distribuído pela Sony Pictures Releasing. O filme é a sequência de Spider-Man: Into the Spider-Verse (2018) sendo ambientado em um multiverso compartilhado de universos alternativos conhecido como Aranhaverso, também é o décimo quarto filme da série de filmes Homem-Aranha.",
+    "ano": 2023,
+    "link": "https://www.imdb.com/pt/title/tt9362722/?ref_=nv_sr_srsg_3_tt_5_nm_3_in_0_q_aranverso",
+    "tags" : [
+      "Super-herói",
+      "Ação",
+      "Épico",
+      "Blockbuster",
+      "Recorde de Bilheteria"
+    ]
+  },
+  {
+    "nome": "O Poderoso Chefão",
+    "descricao": "Um épico de httpscrime que detalha a transição de poder dentro de uma família da máfia italiana em Nova York.",
+    "ano": "1972",
+    "link": "https://www.imdb.com/title/tt0068646/",
+    "tags": [
+      "Drama",
+      "Crime",
+      "Clássico",
+      "Influente",
+      "Década de 70"
+    ]
+  },
+  {
+    "nome": "Matrix",
+    "descricao": "Um programador descobre que a realidade é uma simulação controlada por máquinas e se junta a rebeldes para lutar pela liberdade.",
+    "ano": "1999",
+    "link": "https://www.imdb.com/title/tt0133093/",
+    "tags": [
+      "Ficção Científica",
+      "Ação",
+      "Filosofia",
+      "Efeitos Visuais",
+      "Cultura Pop"
+    ]
+  },
+  {
+    "nome": "Breaking Bad",
+    "descricao": "Um professor de química do ensino médio diagnosticado com câncer começa a fabricar e vender metanfetamina para garantir o futuro financeiro de sua família.",
+    "ano": "2008",
+    "link": "https://www.imdb.com/title/tt0903747/",
+    "tags": [
+      "Série de TV",
+      "Drama",
+      "Thriller",
+      "Crime",
+      "Anti-Herói"
+    ]
+  },
+  {
+    "nome": "Parasita",
+    "descricao": "Uma família pobre se infiltra na vida de uma família rica, desencadeando uma série de eventos inesperados e violentos.",
+    "ano": "2019",
+    "link": "https://www.imdb.com/title/tt6710474/",
+    "tags": [
+      "Thriller",
+      "Sátira Social",
+      "Vencedor do Oscar",
+      "Cinema Sul-Coreano"
+    ]
+  },
+  {
+    "nome": "A Origem",
+    "descricao": "Um ladrão que rouba segredos corporativos usando tecnologia de compartilhamento de sonhos é contratado para realizar o trabalho inverso: implantar uma ideia.",
+    "ano": "2010",
+    "link": "https://www.imdb.com/title/tt1375666/",
+    "tags": [
+      "Ficção Científica",
+      "Ação",
+      "Thriller",
+      "Mind-Bending"
+    ]
+  },
+  {
+    "nome": "O Senhor dos Anéis: A Sociedade do Anel",
+    "descricao": "Um jovem hobbit herda um anel poderoso e embarca em uma jornada épica para destruí-lo antes que o Senhor do Escuro o use para conquistar a Terra Média.",
+    "ano": "2001",
+    "link": "https://www.imdb.com/title/tt0120737/",
+    "tags": [
+      "Fantasia",
+      "Aventura",
+      "Épico",
+      "Adaptação Literária"
+    ]
+  },
+  {
+    "nome": "Game of Thrones",
+    "descricao": "Nove famílias nobres lutam pelo controle das terras míticas de Westeros, enquanto uma ameaça antiga retorna.",
+    "ano": "2011",
+    "link": "https://www.imdb.com/title/tt0944947/",
+    "tags": [
+      "Série de TV",
+      "Fantasia",
+      "Drama",
+      "Intriga Política",
+      "Fenômeno Global"
+    ]
+  },
+  {
+    "nome": "Pulp Fiction",
+    "descricao": "As vidas de dois assassinos de aluguel, um boxeador, a esposa de um gangster e um par de assaltantes se entrelaçam em Los Angeles.",
+    "ano": "1994",
+    "link": "https://www.imdb.com/title/tt0110912/",
+    "tags": [
+      "Crime",
+      "Cult",
+      "Neo-Noir",
+      "Diálogos Marcantes"
+    ]
+  },
+  {
+    "nome": "Corra!",
+    "descricao": "Um jovem negro visita a propriedade da família de sua namorada branca e descobre um segredo sinistro por trás de sua recepção exageradamente educada.",
+    "ano": "2017",
+    "link": "https://www.imdb.com/title/tt5052448/",
+    "tags": [
+      "Terror",
+      "Thriller",
+      "Crítica Social",
+      "Debut de Diretor"
+    ]
+  },
+  {
+    "nome": "O Labirinto do Fauno",
+    "descricao": "Na Espanha de 1944, uma jovem garota fascinada por contos de fadas escapa para um mundo de fantasia para lidar com a crueldade da guerra.",
+    "ano": "2006",
+    "link": "https://www.imdb.com/title/tt0457430/",
+    "tags": [
+      "Fantasia Sombria",
+      "Drama",
+      "Guerra",
+      "Conto de Fadas Adulto"
+    ]
+  },
+  {
+    "nome": "Stranger Things",
+    "descricao": "Um grupo de crianças em uma pequena cidade descobre forças sobrenaturais, experimentos secretos do governo e um portal para uma dimensão alternativa.",
+    "ano": "2016",
+    "link": "https://www.imdb.com/title/tt4574334/",
+    "tags": [
+      "Série de TV",
+      "Ficção Científica",
+      "Terror",
+      "Nostalgia",
+      "Anos 80"
+    ]
+  },
+  {
+    "nome": "Vingadores: Ultimato",
+    "descricao": "Os Vingadores sobreviventes unem forças para reverter o estalar de dedos de Thanos e restaurar a ordem no universo.",
+    "ano": "2019",
+    "link": "https://www.imdb.com/title/tt4154796/",
+    "tags": [
+      "Super-herói",
+      "Ação",
+      "Épico",
+      "Blockbuster",
+      "Recorde de Bilheteria"
+    ]
+  },
+  {
+    "nome": "Mad Max: Estrada da Fúria",
+    "descricao": "Em um futuro pós-apocalíptico, uma mulher rebelde e um homem solitário fogem de um tirano, iniciando uma perseguição de carros implacável.",
+    "ano": "2015",
+    "link": "https://www.imdb.com/title/tt1392190/",
+    "tags": [
+      "Ação",
+      "Pós-apocalíptico",
+      "Distopia",
+      "Cinematografia"
+    ]
+  },
+  {
+    "nome": "2001: Uma Odisseia no Espaço",
+    "descricao": "A jornada de um grupo de astronautas em busca de um monolito que pode ser a chave para a evolução humana.",
+    "ano": "1968",
+    "link": "https://www.imdb.com/title/tt0062622/",
+    "tags": [
+      "Ficção Científica",
+      "Clássico",
+      "Filosofia",
+      "Inovação Visual"
+    ]
+  },
+  {
+    "nome": "A Viagem de Chihiro",
+    "descricao": "Uma jovem se aventura em um mundo espiritual estranho e deve trabalhar para libertar seus pais, que foram transformados em porcos por uma bruxa.",
+    "ano": "2001",
+    "link": "https://www.imdb.com/title/tt0245429/",
+    "tags": [
+      "Animação",
+      "Fantasia",
+      "Ghibli",
+      "Vencedor do Oscar"
+    ]
+  },
+  {
+    "nome": "Se7en: Os Sete Crimes Capitais",
+    "descricao": "Dois detetives (um jovem e um veterano) caçam um serial killer que baseia seus crimes nos sete pecados capitais.",
+    "ano": "1995",
+    "link": "https://www.imdb.com/title/tt0114369/",
+    "tags": [
+      "Thriller",
+      "Policial",
+      "Neo-Noir",
+      "Suspense Psicológico"
+    ]
+  },
+  {
+    "nome": "O Iluminado",
+    "descricao": "Um escritor assume o cargo de zelador de inverno em um hotel isolado e começa a sucumbir a uma influência maligna que o leva à loucura.",
+    "ano": "1980",
+    "link": "https://www.imdb.com/title/tt0081517/",
+    "tags": [
+      "Terror",
+      "Psicológico",
+      "Clássico",
+      "Adaptação de Stephen King"
+    ]
+  },
+  {
+    "nome": "La La Land: Cantando Estações",
+    "descricao": "Um músico de jazz e uma aspirante a atriz se apaixonam em Los Angeles enquanto tentam conciliar seus sonhos e carreiras.",
+    "ano": "2016",
+    "link": "https://www.imdb.com/title/tt3783958/",
+    "tags": [
+      "Musical",
+      "Romance",
+      "Drama",
+      "Homenagem Clássica"
+    ]
+  },
+  {
+    "nome": "Cidade de Deus",
+    "descricao": "A história da vida no violento subúrbio do Rio de Janeiro, narrada pela perspectiva de um jovem aspirante a fotógrafo.",
+    "ano": "2002",
+    "link": "https://www.imdb.com/title/tt0317248/",
+    "tags": [
+      "Drama",
+      "Crime",
+      "Cinema Nacional",
+      "Reconhecimento Internacional"
+    ]
+  },
+  {
+    "nome": "Fleabag",
+    "descricao": "Uma mulher espirituosa, mas irritada e sexualmente ativa, navega pela vida moderna em Londres enquanto lida com o luto.",
+    "ano": "2016",
+    "link": "https://www.imdb.com/title/tt5687848/",
+    "tags": [
+      "Série de TV",
+      "Comédia Dramática",
+      "Quarta Parede",
+      "Escrita Premiada"
+    ]
+  },
+  {
+    "nome": "Psicose",
+    "descricao": "Uma secretária rouba dinheiro e se hospeda em um motel isolado administrado por um homem tímido e dominado pela mãe.",
+    "ano": "1960",
+    "link": "https://www.imdb.com/title/tt0054215/",
+    "tags": [
+      "Suspense",
+      "Clássico",
+      "Terror",
+      "Hitchcock"
+    ]
+  },
+  {
+    "nome": "Cisne Negro",
+    "descricao": "Uma bailarina ambiciosa e perfeccionista desce a uma espiral de loucura enquanto compete pelo papel principal em 'O Lago dos Cisnes'.",
+    "ano": "2010",
+    "link": "https://www.imdb.com/title/tt0947798/",
+    "tags": [
+      "Drama",
+      "Thriller Psicológico",
+      "Atuação",
+      "Arte"
+    ]
+  },
+  {
+    "nome": "Duna",
+    "descricao": "Um jovem herdeiro é forçado a viajar para o planeta mais perigoso do universo para garantir o futuro de seu povo.",
+    "ano": "2021",
+    "link": "https://www.imdb.com/title/tt1160419/",
+    "tags": [
+      "Ficção Científica",
+      "Épico",
+      "Aventura",
+      "Visualmente Deslumbrante",
+      "Adaptação"
+    ]
+  },
+  {
+    "nome": "Atlanta",
+    "descricao": "Um jovem tenta fazer sucesso na cena rap de Atlanta para sustentar sua filha e sua ex-namorada.",
+    "ano": "2016",
+    "link": "https://www.imdb.com/title/tt4288182/",
+    "tags": [
+      "Série de TV",
+      "Comédia",
+      "Sátira Social",
+      "Surrealismo"
+    ]
+  },
+  {
+    "nome": "Chernobyl",
+    "descricao": "Uma minissérie que dramatiza a história verídica do desastre nuclear de Chernobyl em 1986 e os esforços para mitigar a catástrofe.",
+    "ano": "2019",
+    "link": "https://www.imdb.com/title/tt7366338/",
+    "tags": [
+      "Minissérie",
+      "Drama Histórico",
+      "Thriller",
+      "Catástrofe"
+    ]
+  }
+]
